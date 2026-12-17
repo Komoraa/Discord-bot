@@ -428,6 +428,7 @@ async def on_message(message):
         return
 
     role = discord.utils.get(message.guild.roles, name = "Don't Starve Together")
+    role2 = discord.utils.get(message.guild.roles, name = "Marvel Rivals")
 
     cont = message.content
     contl = cont.lower()
@@ -443,6 +444,9 @@ async def on_message(message):
 
     if role in message.role_mentions or "don't starve together" in contl:
         await message.channel.send("https://tenor.com/view/kekwtf-gif-18599263")
+
+    if role2 in message.role_mentions or "marvel rivals" in contl:
+        await message.channel.send('https://cdn.discordapp.com/attachments/221699804609249280/1583180265231220787/RDT_20261217_1629018922420005888530387.jpg?ex=6b257305&is=6b242185&hm=90509ab78281a588cde2e784d26bf1448f7170de39204fd594edbff8b843f8f5')
 
     if message.author in fish_user_list:
         await message.add_reaction('🐟')
